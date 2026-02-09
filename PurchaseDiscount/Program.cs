@@ -1,17 +1,23 @@
 ﻿Console.WriteLine("Please enter price");
-double price = Convert.ToDouble(Console.ReadLine());
+double BillAmount = Convert.ToDouble(Console.ReadLine());
 double FinalPrice = 0;
-if (price >= 500)
+if(BillAmount <=0)
 {
-    FinalPrice = price - (price * 0.2);
+    Console.WriteLine("Invalid number");
 }
-else if (price < 500 && price > 300)
+else if (BillAmount >= 500)
 {
-    FinalPrice = price - (price * 0.1);
+    FinalPrice = BillAmount - (BillAmount * 0.2);
+    Console.WriteLine($"Final price : {FinalPrice}");
+}
+else if (BillAmount < 500 && BillAmount > 300)
+{
+    FinalPrice = BillAmount - (BillAmount * 0.1);
+    Console.WriteLine($"Final price : {FinalPrice}");
 }
 else
 {
-    FinalPrice = price;
+    FinalPrice = BillAmount;
+    Console.WriteLine($"Final price : {FinalPrice}");
 }
 
-Console.WriteLine($"Final price : {FinalPrice}");
